@@ -1,0 +1,53 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>تخصيص متاجر سلة وربط زاتكا | Salla theme setup and ZATCA bridge</title>
+<meta name="description" content="Two small services for Salla stores: theme customization and a ZATCA Phase 2 bridge setup. Tested in simulation only.">
+<style>
+*{box-sizing:border-box;margin:0}body{font-family:'Noto Naskh Arabic','Noto Sans Arabic',system-ui,sans-serif;background:#fbfaf6;color:#14231f;line-height:1.8}
+header{background:#0f3a30;color:#fff;padding:36px 20px 28px}.w{max-width:860px;margin:0 auto;padding:0 20px}
+header h1{font-size:clamp(26px,5vw,40px);line-height:1.35}header p{margin-top:10px;opacity:.9;font-size:18px}
+.lang{float:left;display:flex;gap:6px}.lang button{background:transparent;border:1px solid #c9a15a;color:#fff;border-radius:20px;padding:4px 14px;font:inherit;cursor:pointer}.lang button[aria-pressed=true]{background:#c9a15a;color:#111}
+.card{background:#fff;border:1px solid #e4dfd0;border-radius:14px;padding:22px;margin:22px 0}.card h2{font-size:24px;color:#0f3a30}
+.price{display:inline-block;background:#c9a15a;color:#111;border-radius:20px;padding:2px 14px;font-weight:700;margin:6px 0}
+ul{padding-inline-start:22px}li{margin:2px 0}.note{background:#f1ece0;border-radius:10px;padding:12px 16px;margin-top:12px}
+a{color:#0f3a30}.btn{display:inline-block;margin-top:12px;background:#0f3a30;color:#fff;padding:8px 20px;border-radius:24px;text-decoration:none}
+footer{padding:24px 0 40px;color:#555;font-size:14px}[hidden]{display:none!important}
+</style></head><body>
+<header><div class=w><div class=lang><button id=bAr aria-pressed=true>العربية</button><button id=bEn aria-pressed=false>English</button></div>
+<h1 data-l=ar>تخصيص متاجر سلة وربط الفوترة الإلكترونية</h1><h1 data-l=en hidden>Salla store theme setup and e-invoicing bridge</h1>
+<p data-l=ar>خدمتان صغيرتان لأصحاب المتاجر على سلة. أوضح لك ما يشمله كل سعر وما لا يشمله قبل أن تدفع.</p>
+<p data-l=en hidden>Two small services for Salla store owners. I state what each price covers and what it does not before you pay.</p></div></header>
+<main class=w>
+<section class=card id=a><div data-l=ar><h2>تخصيص قالب متجر سلة</h2><div class=price>من 60 دولارًا</div>
+<p>أعدّل قالب متجرك: الألوان والخطوط والتخطيط، وضبط الاتجاه من اليمين لليسار، ومراجعة شكل الجوال، وترتيب أقسام الصفحة الرئيسية والبنرات.</p>
+<ul><li>ترسل رابط المتجر وقائمة قصيرة بما تريد تغييره.</li><li>أؤكد لك النطاق والسعر قبل أن أبدأ.</li><li>أطبّق التعديلات على نسخة أولًا، وتراجعها أنت.</li></ul>
+<div class=note>لا يشمل: تطوير تطبيقات جديدة، تصميم شعار، تصوير منتجات. السعر النهائي يعتمد على عدد الصفحات.</div>
+<p>مثال حي على متجر تجريبي أعددته: <a href="https://salla-twilight-luxury-pro.vercel.app" rel=noopener>salla-twilight-luxury-pro.vercel.app</a> (متجر تجريبي وليس عميلًا).</p></div>
+<div data-l=en hidden><h2>Salla theme customization</h2><div class=price>from $60</div>
+<p>I customize your store theme: colors, fonts, layout, RTL fixes, a mobile check, and cleanup of home page sections and banners.</p>
+<ul><li>You send the store link and a short list of changes.</li><li>I confirm scope and price before I start.</li><li>I apply changes on a copy first, then you review.</li></ul>
+<div class=note>Not included: new app development, logo design, product photography. Final price depends on the number of pages.</div>
+<p>A live demo storefront I set up: <a href="https://salla-twilight-luxury-pro.vercel.app" rel=noopener>salla-twilight-luxury-pro.vercel.app</a> (a demo store, not a client).</p></div>
+<a class=btn id=orderA hidden></a></section>
+<section class=card id=b><div data-l=ar><h2>إعداد جسر زاتكا (المرحلة الثانية) لمتجر سلة</h2><div class=price>من 120 دولارًا</div>
+<p>أُعدّ جسرًا مفتوح المصدر يربط متجر سلة بمنصة فاتورة (المرحلة الثانية)، ويعمل على الخادم الخاص بك. يغطي استقبال أحداث سلة وعدّاد تسلسل الفواتير وسلسلة التجزئة والتوقيع ورمز QR وإعادة المحاولة عند توقف الخدمة.</p>
+<div class=note><b>الحالة بصراحة:</b> اختُبر في بيئة المحاكاة فقط. لا أدّعي اعتمادًا من الهيئة ولا ضمان امتثال. أنت أو محاسبك تؤكدان أنه يناسب نشاطك.</div>
+<ul><li>آخر موعد للربط للموجة 25: 1 فبراير 2027 (<a href="https://zatca.gov.sa/en/MediaCenter/News/Pages/Wave25-E-invoicing.aspx" rel=noopener>المصدر</a>).</li><li>المطلوب: خادمك الخاص، وبيانات اعتماد زاتكا الخاصة بك، وصلاحية مدير على متجرك.</li></ul>
+<p>الشيفرة والشرح: <a href="https://ziadtaham.github.io/zatca-salla-bridge/" rel=noopener>zatca-salla-bridge</a></p></div>
+<div data-l=en hidden><h2>ZATCA Phase 2 bridge setup for a Salla store</h2><div class=price>from $120</div>
+<p>I set up an open-source bridge that connects a Salla store to ZATCA Phase 2 (Fatoora), running on your own server. It covers Salla webhook intake, invoice sequence counters, the hash chain, signing, the QR code, and retry when the service is down.</p>
+<div class=note><b>Status, plainly:</b> tested in the ZATCA simulation environment only. I do not claim ZATCA approval or guarantee compliance. You or your accountant confirm that it fits your business.</div>
+<ul><li>Wave 25 integration deadline: Feb 1, 2027 (<a href="https://zatca.gov.sa/en/MediaCenter/News/Pages/Wave25-E-invoicing.aspx" rel=noopener>source</a>).</li><li>Needed: your own server, your own ZATCA credentials, admin access on your store.</li></ul>
+<p>Code and docs: <a href="https://ziadtaham.github.io/zatca-salla-bridge/" rel=noopener>zatca-salla-bridge</a></p></div>
+<a class=btn id=orderB hidden></a></section>
+<section class=card><div data-l=ar><h2>كيف تطلب</h2><p>الطلب يتم عبر المنصة التي تضمن حقك: يبقى المبلغ محفوظًا حتى تستلم العمل. لا أطلب دفعًا خارج المنصة.</p></div>
+<div data-l=en hidden><h2>How to order</h2><p>Orders go through a platform that holds the payment until you accept the work. I do not ask for payment outside it.</p></div></section>
+</main><footer><div class=w><span data-l=ar>صيغ بمساعدة أدوات ذكاء اصطناعي.</span><span data-l=en hidden>Drafted with AI tools.</span></div></footer>
+<script>
+// Order links: set these once the listings are live. A button stays hidden until its URL is set.
+var ORDER={a:{url:"",ar:"اطلب التخصيص",en:"Order theme customization"},b:{url:"",ar:"اطلب إعداد الجسر",en:"Order bridge setup"}};
+var cur="ar";function show(l){cur=l;document.documentElement.lang=l;document.documentElement.dir=l=="ar"?"rtl":"ltr";
+document.querySelectorAll("[data-l]").forEach(function(e){e.hidden=e.dataset.l!=l});
+bAr.setAttribute("aria-pressed",l=="ar");bEn.setAttribute("aria-pressed",l=="en");
+[["a","orderA"],["b","orderB"]].forEach(function(p){var o=ORDER[p[0]],b=document.getElementById(p[1]);if(o.url){b.href=o.url;b.textContent=o[l];b.hidden=false}})}
+bAr.onclick=function(){show("ar")};bEn.onclick=function(){show("en")};show("ar");
+</script></body></html>
